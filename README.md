@@ -1,61 +1,76 @@
-🩵 AquaSynu – Smart Water Tracker App
+<div align="center">
+  <img src="https://github.com/yourusername/aquasynu/assets/app_icon.png" alt="AquaSynu Logo" width="120" />
+  <h1>💧 AquaSynu</h1>
+  <p><b>Smart Water Tracker App</b></p>
+  <p>Stay hydrated. Stay healthy.</p>
+  <a href="https://shivacodes.com">shivacodes.com</a>
+  <br/><br/>
+  <img src="https://github.com/yourusername/aquasynu/releases/latest/download/aquasynu-qr.png" alt="Download QR" width="180" />
+  <br/>
+  <a href="https://github.com/yourusername/aquasynu/releases/latest](https://github.com/SMani0547/AquaSync_AppDownload/releases/download/v1.0.0/AquaSync.V1.0.apk">
+    🔽 Download Latest APK
+  </a>
+</div>
 
-AquaSynu helps you stay hydrated and healthy by reminding you to drink water regularly throughout the day.
-Built with modern cross-platform tech, it works seamlessly on Android devices and gives you full control over your hydration goals.
+---
 
-🚀 Features
+## 🩵 About AquaSynu
 
-💧 Smart hydration tracking with daily goals
+**AquaSynu** is a smart water tracking app that helps you stay hydrated throughout the day.  
+Built with **React + Capacitor**, it combines simplicity, elegance, and efficiency — all in one app.
 
-🔔 Customizable water reminders
+---
 
-📊 Daily progress and hydration summary
+## 🚀 Features
 
-🌤️ Climate & activity-based water intake calculation
+- 💧 **Smart Hydration Tracking** — Log your daily water intake effortlessly  
+- 🔔 **Personalized Reminders** — Get hydration alerts that fit your schedule  
+- 📊 **Progress Dashboard** — View your daily and weekly stats  
+- 🌤️ **Adaptive Goal Suggestions** — Adjusts for weather and activity levels  
+- 🎨 **Beautiful Blue UI** — A clean, refreshing theme inspired by water  
+- ☁️ **Offline Ready** — Works without needing an account or internet
 
-🧠 Simple and intuitive interface
+---
 
-☁️ Secure local data storage (no login required)
+## ⚙️ Installation Guide
 
-📱 Download APK
+1. Download the latest `AquaSynu.apk` from the [Releases](https://github.com/SMani0547/AquaSync_AppDownload/releases/download/v1.0.0/AquaSync.V1.0.apk) section.  
+2. On your Android device, enable **Install Unknown Apps** (Settings → Security).  
+3. Tap the file to install.  
+4. Start tracking your hydration journey! 💧
 
-Scan the QR code below 👇 (or click the link once you upload your release)
+---
 
-🔗 Download AquaSynu APK
+## 🧩 Tech Stack
 
-(Replace the link above after your release is published.)
+| Layer | Technology |
+|-------|-------------|
+| Frontend | React |
+| Mobile Runtime | Capacitor |
+| Language | JavaScript / TypeScript |
+| Backend (optional) | Supabase / Local Storage |
+| Notifications | Native Capacitor API |
 
-🛠️ Tech Stack
+---
 
-Frontend: React + Capacitor
+## 🧠 Upcoming Features
 
-Platform: Android
+- 📱 Home-screen hydration widget  
+- 🔗 Google sign-in & cloud sync  
+- 🧊 Ice-water mode (temperature-based intake)  
+- 🎵 Custom reminder sounds  
+- 🌙 Dark mode  
 
-Language: JavaScript / TypeScript
+---
 
-Backend: (Optional) Supabase / Local Storage
+## 👨‍💻 Developer
 
-🧩 Upcoming Features
+**Developed by Mrunmayi and Shiva**  
+Creating seamless digital experiences that blend technology and creativity.  
+Follow for updates, improvements, and new releases.
 
-📦 Home-screen hydration widget
+---
 
-☁️ Google account sync
-
-🎨 Themes and personalization options
-
-📱 iOS version (under development)
-
-⚙️ Installation
-
-Download the latest .apk from the Releases
- section.
-
-On your Android device, enable “Install unknown apps” for your browser or file manager.
-
-Open the APK and install AquaSynu.
-
-🧠 About the Developer
-
-Developed by Mrunmayi and Shiva
- – bringing clean and creative code to life.
-Follow the journey on GitHub and stay tuned for future updates!
+<div align="center">
+  <sub>© 2025 ShivaCodes — All rights reserved.</sub>
+</div>
