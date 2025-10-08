@@ -26,7 +26,7 @@ Built with **React + Capacitor**, it combines simplicity, elegance, and efficien
 - 💧 **Smart Hydration Tracking** — Log your daily water intake effortlessly  
 - 🔔 **Personalized Reminders** — Get hydration alerts that fit your schedule  
 - 📊 **Progress Dashboard** — View your daily and weekly stats  
-- 🌤️ **Adaptive Goal Suggestions** — Adjusts for weather and activity levels  
+- 🌤️ **Adaptive Goal Suggestions** — Adjusts activity levels  
 - 🎨 **Beautiful Blue UI** — A clean, refreshing theme inspired by water  
 - ☁️ **Offline Ready** — Works without needing an account or internet
 
